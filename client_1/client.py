@@ -5,7 +5,6 @@ from tensorflow.keras.models import load_model
 from common.data_utils import load_csv_data
 
 # ============================
-# ============================
 parser = argparse.ArgumentParser()
 parser.add_argument("--client_id", type=int, required=True, help="Unique client ID")
 parser.add_argument("--epochs", type=int, default=2, help="Number of training epochs")
