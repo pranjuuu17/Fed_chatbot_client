@@ -5,7 +5,6 @@ from tensorflow.keras.models import load_model
 from common.data_utils import load_csv_data
 
 # ============================
-# Parse client arguments
 # ============================
 parser = argparse.ArgumentParser()
 parser.add_argument("--client_id", type=int, required=True, help="Unique client ID")
